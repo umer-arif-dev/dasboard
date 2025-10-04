@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "name": "Mr. Ali",
+    "qualification": "MSc Physics",
+    "lectures": [
+      { "subject": "Physics", "time": "9:00 AM" },
+      { "subject": "Math", "time": "11:00 AM" }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Miss Sara",
+    "qualification": "MA English",
+    "lectures": [{ "subject": "English", "time": "10:00 AM" }]
+  },
+  {
+    "id": 2,
+    "name": "Miss Sara",
+    "qualification": "MA English",
+    "lectures": [{ "subject": "English", "time": "10:00 AM" }]
+  },
+  {
+    "id": 2,
+    "name": "Miss Sara",
+    "qualification": "MA English",
+    "lectures": [{ "subject": "English", "time": "10:00 AM" }]
+  },
+  {
+    "id": 2,
+    "name": "Miss Sara",
+    "qualification": "MA English",
+    "lectures": [{ "subject": "English", "time": "10:00 AM" }]
+  }
+]

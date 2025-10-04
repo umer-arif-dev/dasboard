@@ -1,0 +1,8 @@
+[
+    { "subject": "Math", "marks": 85, "grade": "A" },
+    { "subject": "Physics", "marks": 78, "grade": "B" },
+    { "subject": "English", "marks": 92, "grade": "A+" },
+    { "subject": "Chemistry", "marks": 88, "grade": "A" },
+    { "subject": "Computer", "marks": 95, "grade": "A+" }
+  ]
+  

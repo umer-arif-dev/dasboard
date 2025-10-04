@@ -1,0 +1,182 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.dashboard {
+  display: flex;
+  height: 100vh;
+  flex-direction: row;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  background: #2c3e50;
+  color: white;
+  padding: 20px;
+}
+
+.sidebar h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.sidebar button {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+  background: #34495e;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.sidebar button:hover {
+  background: #1abc9c;
+}
+
+
+.content {
+  flex: 1;
+  padding: 20px;
+  background: #ecf0f1;
+  overflow-y: auto;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+
+@media (max-width: 600px) {
+  .dashboard {
+    flex-direction: column; 
+  }
+
+  .sidebar {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px;
+  }
+
+  .sidebar h2 {
+    display: none; 
+  }
+
+  .sidebar button {
+    flex: 1;
+    margin: 0 5px;
+    padding: 8px;
+    font-size: 14px;
+  }
+
+  .content {
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  .card {
+    padding: 10px;
+  }
+}
+
+@media (max-width: 800px) {
+  .sidebar {
+    font-size: 15px;
+  }
+
+  .sidebar button {
+    font-size: 14px;
+    padding: 8px;
+  }
+
+  .content {
+    font-size: 15px;
+    padding: 15px;
+  }
+}
+
+
+.table-heading {
+  text-align: center;
+  margin: 20px 0;
+  font-size: 28px;
+  color: #2c3e50;
+}
+
+/* Table styling */
+.results-table {
+  width: 100%; 
+  border-collapse: collapse; 
+  margin: 0 auto; 
+  font-size: 16px;
+  background: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.results-table th,
+.results-table td {
+  border: 1px solid #ddd;
+  padding: 12px 15px;
+  text-align: center;
+}
+
+.results-table th {
+  background-color: #1abc9c;
+  color: white;
+  text-transform: uppercase;
+}
+
+.results-table tr:nth-child(even) {
+  background-color: #f9f9f9; 
+}
+
+.results-table tr:hover {
+  background-color: #f1f1f1;
+}
+
+.hamburger {
+  display: none;
+  font-size: 28px;
+  padding: 10px 15px;
+  background: #2c3e50;
+  color: white;
+  cursor: pointer;
+}
+
+
+@media (max-width: 700px) {
+  .dashboard {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    display: none; 
+    width: 100%;
+    flex-direction: column;
+    background: #2c3e50;
+  }
+
+  .sidebar.show {
+    display: flex; 
+  }
+
+  .hamburger {
+    display: block; 
+    text-align: left;
+  }
+
+  .sidebar button {
+    margin: 5px 0;
+    width: 100%;
+  }
+}
